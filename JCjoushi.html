@@ -4,17 +4,6 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>JC上司</title>
-
-      <!-- Google tag (gtag.js) -->
-      <script async src="https://www.googletagmanager.com/gtag/js?id=G-N3CT77V81G"></script>
-      <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-
-        gtag('config', 'G-N3CT77V81G');
-      </script>
-
 <link rel="shortcut icon" href="img/favicon.ico">
 </head>
 <body>
@@ -466,6 +455,10 @@
         <!-- 新しい更新はここに追加（上が最新） -->
         <div class="history-item">
           <span class="history-new">NEW</span>
+          <div class="history-date">2026/12/07</div>
+          <div class="history-text">MANGA #11『老眼が治った！』を追加</div>
+        </div>
+        <div class="history-item">
           <div class="history-date">2026/04/12</div>
           <div class="history-text">Visual Novel GameにてEP2『社員食堂の誤解』を追加</div>
         </div>
@@ -562,8 +555,12 @@ const episodes = [
   { ep:"#10", title:"会議中ドキドキ事件", 
          desc:"資料を見せながら上目遣いをしてくる佐藤。不意に見せる その可愛さに心が崩壊し、動揺が隠せない田中……‼‼",
          imgs:["comic/JCj_10.jpg"],
-         emoji:"🎬", scene:"「俺も全然慣れねえーッ!!!!」", new:true },
-  { ep:"#11", title:"Coming soon...", desc:"次回エピソード準備中", emoji:"✨", scene:"", coming:true },
+         emoji:"🎬", scene:"「俺も全然慣れねえーッ!!!!」" },
+  { ep:"#11", title:"老眼が治った！", 
+         desc:"若返った体で老眼まで治っていた佐藤。細かい文字が読めるのが嬉しくて、至近距離でスマホを見せつけてくる。その無自覚さに田中の視線が泳ぐ……‼",
+         imgs:["comic/JCj_11.jpg"],
+         emoji:"📱", scene:"「胸元がちらりと…！ やべえええええッッッッ!!!」", new:true },
+  { ep:"#12", title:"Coming soon...", desc:"次回エピソード準備中", emoji:"✨", scene:"", coming:true },
 ];
 
 const grid=document.getElementById('mangaGrid');
